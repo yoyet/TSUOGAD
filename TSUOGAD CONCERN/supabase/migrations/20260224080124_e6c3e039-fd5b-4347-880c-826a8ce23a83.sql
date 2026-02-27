@@ -1,0 +1,1 @@
+ALTER TABLE public.submissions ADD COLUMN meeting_schedule TEXT DEFAULT NULL;
